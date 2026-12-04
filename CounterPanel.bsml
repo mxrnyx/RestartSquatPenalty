@@ -1,0 +1,12 @@
+<vertical vertical-fit="PreferredSize" preferred-width="70" child-align="MiddleLeft" bg="panel-top" pad-left="3" pad-right="3" pad-top="2" pad-bottom="2">
+  <text text="Squat Counter" align="Center" font-size="6" />
+  <text text="~status-text" align="Center" font-size="4" />
+  <horizontal min-height="1" />
+  <text text="~total-squats-text" align="Left" font-size="5" />
+  <text text="~restart-count-text" align="Left" font-size="4" />
+  <text text="~squats-owed-text" align="Left" font-size="4" />
+  <text text="~remaining-notes-text" align="Left" font-size="4" />
+  <text text="~next-penalty-text" align="Left" font-size="4" />
+  <horizontal min-height="2" />
+  <toggle-setting text="Enable penalty" value="enabled" apply-on-change="true" />
+</vertical>

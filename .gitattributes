@@ -1,0 +1,5 @@
+* text=auto
+*.cs text eol=crlf
+*.csproj text eol=crlf
+*.bsml text eol=crlf
+*.json text eol=lf

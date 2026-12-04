@@ -1,0 +1,5 @@
+<vertical preferred-width="48" preferred-height="17" child-align="MiddleCenter" bg="panel-top" pad-left="2" pad-right="2" pad-top="1" pad-bottom="1">
+  <text text="TOTAL SQUATS COMPLETED" align="Center" font-size="4" />
+  <text text="~total-count" align="Center" font-size="10" />
+  <text text="~detail-text" align="Center" font-size="3" />
+</vertical>
