@@ -15,10 +15,10 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <EmbeddedResource Include="manifest.json" />
-    <EmbeddedResource Include="Settings.bsml" />
-    <EmbeddedResource Include="CounterPanel.bsml" />
-    <EmbeddedResource Include="FloatingCounter.bsml" />
+    <EmbeddedResource Include="manifest.json" LogicalName="RestartSquatPenalty.manifest.json" />
+    <EmbeddedResource Include="src/UI/Views/Settings.bsml" LogicalName="RestartSquatPenalty.Settings.bsml" />
+    <EmbeddedResource Include="src/UI/Views/CounterPanel.bsml" LogicalName="RestartSquatPenalty.CounterPanel.bsml" />
+    <EmbeddedResource Include="src/UI/Views/FloatingCounter.bsml" LogicalName="RestartSquatPenalty.FloatingCounter.bsml" />
   </ItemGroup>
 
   <ItemGroup>

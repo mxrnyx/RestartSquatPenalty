@@ -10,6 +10,23 @@ A PC mod for Beat Saber 1.40.8. Restarting a song while notes remain starts the 
 - The movable counter window appears in the Solo menu. Its position is saved between game sessions.
 - Squat detection uses a downward VR head-camera movement of about 35 cm. If head tracking is unavailable, the song stays paused until tracking returns.
 
+## Project layout
+
+```text
+src/
+├── Core/                 # Saved settings and run counters
+│   ├── PluginConfig.cs
+│   └── RunState.cs
+├── Gameplay/             # Restart penalty and squat detection
+│   └── RestartPenaltyController.cs
+├── UI/
+│   ├── FloatingCounter/  # Movable Solo counter window
+│   ├── Views/            # BSML layouts
+│   ├── CounterPanel.cs
+│   └── SettingsTab.cs
+└── Plugin.cs             # BSIPA entry point and patches
+```
+
 ## Build
 
 Requires .NET SDK 8+, Beat Saber 1.40.8, BSIPA, BS_Utils, SiraUtil, and Beat Saber Markup Language (BSML). The build uses managed DLLs from the installed game and mods; those third-party files are not included.
@@ -45,6 +62,23 @@ Mornyx
 - Общий счётчик приседаний обнуляется каждые 10 часов.
 - Перемещаемая табличка счётчика отображается в меню Solo; её положение сохраняется между запусками игры.
 - Приседание определяется по опусканию VR-камеры примерно на 35 см. Если трекинг головы временно недоступен, игра остаётся на паузе до его восстановления.
+
+## Структура проекта
+
+```text
+src/
+├── Core/                 # Сохранённые настройки и счётчики
+│   ├── PluginConfig.cs
+│   └── RunState.cs
+├── Gameplay/             # Штраф за рестарт и распознавание приседаний
+│   └── RestartPenaltyController.cs
+├── UI/
+│   ├── FloatingCounter/  # Перемещаемая табличка в Solo
+│   ├── Views/            # Разметка BSML
+│   ├── CounterPanel.cs
+│   └── SettingsTab.cs
+└── Plugin.cs             # Точка входа BSIPA и патчи
+```
 
 ## Сборка
 
